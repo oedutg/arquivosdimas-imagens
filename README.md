@@ -1,6 +1,6 @@
 # Imagens do Arquivos Dimas
 
-Fotos das partidas. Este repositório não faz parte do site: publicar uma imagem aqui não dispara o build do acervo.
+Fotos das partidas. Publicar uma imagem aqui não dispara o build do site.
 
 ## Como adicionar
 
@@ -10,10 +10,8 @@ Fotos das partidas. Este repositório não faz parte do site: publicar uma image
 
 ## Link para colar no acervo
 
-Depois do push, o link direto é:
+Assim que o push terminar, cole no admin da partida, em **Imagens da partida**:
 
-`https://oedutg.github.io/arquivosdimas-imagens/matches_image/nome-do-arquivo.jpg`
+`https://raw.githubusercontent.com/oedutg/arquivosdimas-imagens/main/matches_image/nome-do-arquivo.jpg`
 
-No admin da partida, em **Imagens da partida**, cole esse link completo. A primeira imagem vira a capa. São no máximo 6.
-
-O GitHub Pages deste repositório publica só estas fotos. O site `arquivos.arthurdimas.com.br` não precisa de um deploy novo.
+A primeira imagem vira a capa. São no máximo 6. O site `arquivos.arthurdimas.com.br` não precisa de um deploy novo.
